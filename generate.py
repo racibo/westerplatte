@@ -161,6 +161,7 @@ BATTLE_CAT_COLOR = {c["key"]: c["color"] for c in BATTLE_CATS}
 # Przypisanie kategorii do obiektów taktycznych Westerplatte.
 _BATTLE_PLACE_CAT = {
     "Placówka Prom": "placowki",
+    "Placówka Deika": "placowki",
     "Przystań": "zaplecze",
     "Wartownia nr 1": "wartownie",
     "Wartownia nr 2": "wartownie",
@@ -220,6 +221,7 @@ LIFE_CAT_COLOR = {c["key"]: c["color"] for c in LIFE_CATS}
 # dokładne położenie obiektów tworzących pole bitwy.
 _W_PLACES_RAW = [
     ("Placówka Prom", 54.404203, 18.678780, ["prom"]),
+    ("Placówka Deika", 54.405280, 18.670009, ["deik", "placowka deika"]),
     ("Przystań", 54.405642, 18.668577, ["przystan", "przystani"]),
     ("Wartownia nr 1", 54.405358, 18.675937, ["w1", "wartownia nr 1", "wartownia 1"]),
     ("Wartownia nr 2", 54.404811, 18.671576, ["w2", "wartownia nr 2", "wartownia 2"]),
